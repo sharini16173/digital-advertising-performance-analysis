@@ -103,12 +103,11 @@ Users switch between platforms using the **Facebook / Instagram navigation butto
 ## 🖼️ Screenshots
 
 ### Facebook Dashboard
-<img width="1322" height="741" alt="image" src="https://github.com/user-attachments/assets/8aa97f58-9b5b-49cb-90d4-59a4fca2cc74" />
+<img width="1327" height="743" alt="image" src="https://github.com/user-attachments/assets/12c27b9f-0625-42b5-a8cf-d59e14d6d88e" />
 
 
 ### Instagram Dashboard
-<img width="1345" height="747" alt="image" src="https://github.com/user-attachments/assets/73f8f9d0-e20d-4cc1-92c1-1451bb7e16ab" />
-
+<img width="1327" height="742" alt="image" src="https://github.com/user-attachments/assets/dc5d8177-88ef-4ac0-8fe2-e1e989ac3291" />
 
 ---
 
